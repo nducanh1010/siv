@@ -1,0 +1,36 @@
+Nguyễn Đức Anh
+Frontend Developer — ReactJS / Lynx / Next.js / Angular / Vue
+Hanoi, Vietnam | ngn.ducanhwork@gmail.com | 0357643988 | linkedin.com/in/dawork | github.com/nducanh1010
+
+PROFESSIONAL EXPERIENCE
+  Frontend Developer — Vivas  ->  Hanoi
+     10/2024 - Present
+  Minapp GDS — SuperApp mini-app & landing page (MyTV OTT)  ->  Oct 2024 - Present
+     Lynx, ReactJS, Next.js, Zustand, i18next / next-intl
+    - Built the autopay mini-app with Lynx – a framework that renders native components instead of the DOM – covering mobile top-up and electricity and water bill payment, from bill lookup to registering and confirming.
+    - Handled the on-screen keyboard and the device safe area in the payment confirmation sheets, so they stay usable on small screens.
+    - Built the MyTV subscription landing page with Next.js and Zustand, where subscribers browse packages and check out – with responsive layouts and viewport handling so it renders correctly inside the SuperApp WebView.
+  nFM — Network Fault Management  ->  Nov 2025 - Present
+     Angular, NgRx, RxJS, PrimeNG, Chart.js, @ngx-translate (i18n)
+    - Built the alarm notification settings that decide which engineer gets an SMS when an alarm fires, together with the group rules, the send history and a manual send flow – shipped in both the RAN deployments.
+    - Built the alarm dashboard with drill-down by province and region, so operations staff can see where connections drop.
+    - Built the shift dashboard with the KPI views operators use through a shift, and the ticket creation settings that turn an alarm into a ticket for the dispatch team – the two modules I led on the Core product.
+    - Built all eight alarm and hardware report modules – alarm, cell, RRU, site and hardware – with their Excel and CSV export, and checked the aggregated figures they serve against production data.
+    - Contributed to the shared realtime alert table and the incident ticket monitoring area, handling the live alarm list, colouring rows by severity and the comment, edit and raise-ticket actions.
+    - Worked in an AI-assisted development workflow using Claude Code with repo-level agent rules.
+  Omni Channel, BI Dashboard, brand portals & VNPT AI Camera  ->  Apr 2025 - Oct 2026
+     Vue 3, TypeScript, Tailwind CSS, Nuxt, Vite, Pinia, Figma
+    - Built and maintained the Omni Channel admin CMS and the BI dashboard platform – a Vue 3 and TypeScript codebase for data exploration and dashboards – including the data-lake and ticket views.
+    - Built the admin web platform for VNPT AI Camera in Vue 3 – network, WiFi and system settings screens built from Figma specs – with shared layout, table and import/export components and the Vietnamese and English translations.
+    - Delivered the second-brand web properties and the CMS behind them, using Vue 3 with Nuxt for the public sites and a Vue admin app for content management.
+
+EDUCATION
+  Bachelor of Information Technology | Hanoi University of Natural Resources and Environment | 2024
+
+LANGUAGES
+  - Vietnamese - Native
+  - English - Working proficiency (business communication)
+
+TECHNICAL SKILLS
+  - Programming: TypeScript, JavaScript (ES6+), HTML5, CSS3/SCSS
+  - Technologies: ReactJS, Next.js, Angular, VueJS / Vue 3, Lynx (cross-platform), PrimeNG, Redux, Zustand, NgRx, RxJS, RESTful APIs, HTTP POST / JSON, Rspack, Vite, Git, CI/CD (GitLab, Jenkins, Docker)

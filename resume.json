@@ -1,0 +1,110 @@
+{
+  "name": "Nguyễn Đức Anh",
+  "headline": "Frontend Developer — ReactJS / Lynx / Next.js / Angular / Vue",
+  "contact": {
+    "location": "Hanoi, Vietnam",
+    "email": "ngn.ducanhwork@gmail.com",
+    "phone": "0357643988",
+    "linkedin": "linkedin.com/in/dawork",
+    "github": "github.com/nducanh1010",
+    "website": ""
+  },
+  "summary": "",
+  "skills": [
+    {
+      "category": "Programming",
+      "items": [
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "HTML5",
+        "CSS3/SCSS"
+      ]
+    },
+    {
+      "category": "Technologies",
+      "items": [
+        "ReactJS",
+        "Next.js",
+        "Angular",
+        "VueJS / Vue 3",
+        "Lynx (cross-platform)",
+        "PrimeNG",
+        "Redux",
+        "Zustand",
+        "NgRx",
+        "RxJS",
+        "RESTful APIs",
+        "HTTP POST / JSON",
+        "Rspack",
+        "Vite",
+        "Git",
+        "CI/CD (GitLab, Jenkins, Docker)"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "title": "Frontend Developer",
+      "company": "Vivas",
+      "location": "Hanoi",
+      "start": "10/2024",
+      "end": "Present",
+      "stack": "",
+      "blocks": [
+        {
+          "title": "Minapp GDS — SuperApp mini-app & landing page (MyTV OTT)",
+          "stack": "Lynx, ReactJS, Next.js, Zustand, i18next / next-intl",
+          "start": "Oct 2024",
+          "end": "Present",
+          "bullets": [
+            "Built the autopay mini-app with Lynx – a framework that renders native components instead of the DOM – covering mobile top-up and electricity and water bill payment, from bill lookup to registering and confirming.",
+            "Handled the on-screen keyboard and the device safe area in the payment confirmation sheets, so they stay usable on small screens.",
+            "Built the MyTV subscription landing page with Next.js and Zustand, where subscribers browse packages and check out – with responsive layouts and viewport handling so it renders correctly inside the SuperApp WebView."
+          ]
+        },
+        {
+          "title": "nFM — Network Fault Management",
+          "stack": "Angular, NgRx, RxJS, PrimeNG, Chart.js, @ngx-translate (i18n)",
+          "start": "Nov 2025",
+          "end": "Present",
+          "bullets": [
+            "Built the alarm notification settings that decide which engineer gets an SMS when an alarm fires, together with the group rules, the send history and a manual send flow – shipped in both the RAN deployments.",
+            "Built the alarm dashboard with drill-down by province and region, so operations staff can see where connections drop.",
+            "Built the shift dashboard with the KPI views operators use through a shift, and the ticket creation settings that turn an alarm into a ticket for the dispatch team – the two modules I led on the Core product.",
+            "Built all eight alarm and hardware report modules – alarm, cell, RRU, site and hardware – with their Excel and CSV export, and checked the aggregated figures they serve against production data.",
+            "Contributed to the shared realtime alert table and the incident ticket monitoring area, handling the live alarm list, colouring rows by severity and the comment, edit and raise-ticket actions.",
+            "Worked in an AI-assisted development workflow using Claude Code with repo-level agent rules."
+          ]
+        },
+        {
+          "title": "Omni Channel, BI Dashboard, brand portals & VNPT AI Camera",
+          "stack": "Vue 3, TypeScript, Tailwind CSS, Nuxt, Vite, Pinia, Figma",
+          "start": "Apr 2025",
+          "end": "Oct 2026",
+          "bullets": [
+            "Built and maintained the Omni Channel admin CMS and the BI dashboard platform – a Vue 3 and TypeScript codebase for data exploration and dashboards – including the data-lake and ticket views.",
+            "Built the admin web platform for VNPT AI Camera in Vue 3 – network, WiFi and system settings screens built from Figma specs – with shared layout, table and import/export components and the Vietnamese and English translations.",
+            "Delivered the second-brand web properties and the CMS behind them, using Vue 3 with Nuxt for the public sites and a Vue admin app for content management."
+          ]
+        }
+      ]
+    }
+  ],
+  "projects": [],
+  "education": [
+    {
+      "degree": "Bachelor of Information Technology",
+      "institution": "Hanoi University of Natural Resources and Environment",
+      "location": "",
+      "start": "",
+      "end": "2024",
+      "details": []
+    }
+  ],
+  "certifications": [],
+  "languages": [
+    {"name": "Vietnamese", "level": "Native"},
+    {"name": "English", "level": "Working proficiency (business communication)"}
+  ],
+  "interests": []
+}
