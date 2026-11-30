@@ -1,0 +1,19 @@
+Subject: [Tammi] – Web Frontend Developer – Duc Anh Nguyen
+
+Kính gửi Anh/chị,
+
+Em là Đức Anh, frontend developer tại Vivas (VNPT Media), hai năm làm trong hệ sinh thái MyVNPT.
+
+Đọc JD cho vị trí này, em thấy phần ưu tiên là web mini-app/H5 chạy trong SuperApp hoặc sản phẩm OTT. Em đang làm cả hai.
+
+Với SuperApp, em viết mini-app thanh toán tự động bằng Lynx. Lynx dùng API của React nhưng render native component thay vì DOM, nên em đưa được một codebase vào container của SuperApp mà không phải đóng gói cả ReactDOM cùng runtime CSS. Cùng dự án đó em làm trang đăng ký gói MyTV bằng Next.js và Zustand. Người dùng xem danh mục gói, chọn chu kỳ rồi đăng ký. Phần state em xử lý bằng Zustand, và ba API REST của luồng đăng ký gói thì em tích hợp từ phía web.
+
+Bên nFM, hệ thống quản lý sự cố mạng của VNPT Net, em làm bằng Angular với NgRx và RxJS. Phần em phụ trách là cấu hình gửi cảnh báo theo mức độ và nhóm thiết bị, dashboard theo ca trực, và 8 module báo cáo xuất Excel. Người dùng ở đây là kỹ sự trực, nên giao diện phải đọc được trong điều kiện cảnh báo về liên tục. Bên cạnh đó em cũng tích lũy được kinh nghiệm qua một số dự án đặc thù, như Vue và Nuxt cho các hệ thống quản trị.
+
+Ở Viettel Telecom em không phải giải thích lại chuyện mạng viễn thông. Em làm bên hệ thống vận hành cho nhà mạng, và bên sản phẩm phục vụ lượng người dùng lớn, nên Tammi nằm đúng giữa hai việc em đã làm.
+
+Em ở Hà Nội nên có thể bắt đầu sớm. Rất mong được trao đổi thêm.
+
+Trân trọng,
+Duc Anh Nguyen
+ngn.ducanhwork@gmail.com

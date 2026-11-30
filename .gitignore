@@ -22,6 +22,21 @@ output/m_*.docx
 output/cv_*.docx
 output/conv_*.docx
 
+# ---------------------------------------------------------------------------
+# Private working notes & third-party files - kept on disk, not published
+#   cv_requirements.md / domain_notes.md / interview_prep.md / target_role_brief.md
+#     contain internal VNPT module names and colleague names.
+#   CV_Extracted.docx / create_cv.py / skills-lock.json
+#     belong to a third-party repo, not to this project.
+# ---------------------------------------------------------------------------
+cv_requirements.md
+domain_notes.md
+interview_prep.md
+target_role_brief.md
+CV_Extracted.docx
+create_cv.py
+skills-lock.json
+
 # OS / editor
 Thumbs.db
 .DS_Store
