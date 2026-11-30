@@ -36,6 +36,7 @@ xelatex Nguyen_Duc_Anh_CV.tex
 - Email — ngn.ducanhwork@gmail.com
 - LinkedIn — [linkedin.com/in/dawork](https://linkedin.com/in/dawork)
 - GitHub — [github.com/nducanh1010](https://github.com/nducanh1010)
+- Portfolio — [nducanh1010.github.io](https://nducanh1010.github.io)
 
 ---
 

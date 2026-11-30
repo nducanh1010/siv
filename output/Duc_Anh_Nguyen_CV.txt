@@ -1,20 +1,19 @@
-Nguyễn Đức Anh
+Duc Anh Nguyen
 Frontend Developer — ReactJS / Angular / Next.js / VueJS / Lynx
-Hanoi, Vietnam | ngn.ducanhwork@gmail.com | 0357643988 | linkedin.com/in/dawork | github.com/nducanh1010 | nducanh1010.github.io
+Hanoi, Vietnam | mailto:ngn.ducanhwork@gmail.com | 0357643988 | https://linkedin.com/in/dawork | https://github.com/nducanh1010 | https://nducanh1010.github.io/
 
+PROFESSIONAL SUMMARY
 Frontend Developer with 2 years at Vivas (VNPT Media), shipping consumer mini-app / OTT and internal operations platforms across three parallel product workstreams. ReactJS and Angular: the MyTV subscription flow inside the MyVNPT SuperApp, and nFM alarm management for telecom network operations.
 
 PROFESSIONAL EXPERIENCE
   Frontend Developer — Vivas (VNPT Media)  ->  Hanoi
-     TypeScript, ReactJS, Angular, Next.js, Vue 3, Lynx, Zustand, NgRx, RxJS  ->  Oct 2024 - Present
+     TypeScript, ReactJS, Angular, Next.js, Vue 3, Lynx, Zustand, NgRx, RxJS  |  10/2024 - Present
   Minapp GDS — SuperApp mini-app & landing page (MyTV OTT)  ->  Oct 2024 - Present
-     Lynx, ReactJS, Next.js, Zustand, TanStack Query, i18next / next-intl
     - Built the autopay mini-app in Lynx across 3 payment flows – mobile top-up, electricity and water bills – each running lookup → register → confirm, rendered natively so it opens fast inside the SuperApp.
     - Kept the 3 payment confirmation sheets usable on small screens by offsetting each one for the on-screen keyboard and the device safe area.
     - Built the MyTV subscription landing page in Next.js and Zustand – package browsing through checkout – with mobile-first layouts, hover detection and viewport handling, so it renders correctly in the SuperApp WebView and on the open web.
     - Shipped the MyTV purchase flow in the MyVNPT SuperApp – a national-scale consumer platform – with responsive, cross-browser UI verified on Chrome, Safari and Android WebView.
   nFM — Network Fault Management  ->  Nov 2025 - Present
-     Angular, NgRx, RxJS, PrimeNG, Chart.js, Jasmine, @ngx-translate (i18n)
     - Owned all 4 alarm notification modules – single rules, group rules, send history and manual send – that decide which engineer gets an SMS when an alarm fires, shipped in both RAN deployments.
     - Built the 3 disconnect charts on the alarm dashboard – by province, by region and unprocessed by province – so on-call staff can see where connections drop before sending a technician.
     - Led the 2 modules I wrote most of on nFM Core – the shift dashboard, which shows KPI per shift so the outgoing team can hand over, and the ticket settings that turn an alarm into a dispatch ticket.
@@ -23,7 +22,6 @@ PROFESSIONAL EXPERIENCE
     - Set up the Jasmine component-test scaffolding for the modules I owned.
     - Worked in an AI-assisted development workflow with repo-level agent rules, where code review runs as a webhook that checks every pull request against its spec before merge.
   Omni Channel, BI Dashboard, brand portals & VNPT AI Camera  ->  Apr 2025 - Oct 2026
-     Vue 3, TypeScript, Tailwind CSS, Nuxt, Vite, Pinia, Figma
     - Built the Omni Channel admin CMS and the BI dashboard platform in Vue 3 and TypeScript – data exploration and dashboards, plus the data-lake and ticket views.
     - Built the admin portal for VNPT AI Camera in Vue 3 – network and WiFi settings screens with form validation, from Figma specs – on shared layout, table and import/export components, in Vietnamese and English.
     - Delivered the second-brand web properties and the CMS behind them – Vue 3 with Nuxt for the public sites, a Vue admin app for content management.

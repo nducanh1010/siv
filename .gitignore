@@ -15,6 +15,12 @@ CV.zip
 _testout/
 __c.docx
 *.tmp
+# Word owner/lock files (~$name.docx)
+~$*
+# Temp copies used while converting to PDF (Word keeps them locked)
+output/m_*.docx
+output/cv_*.docx
+output/conv_*.docx
 
 # OS / editor
 Thumbs.db
