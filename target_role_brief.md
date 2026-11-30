@@ -8,8 +8,8 @@ Source: `New Text Document.txt` (identical to `JD_Tammi_Web_Frontend_Developer.d
 - **Email:** ngn.ducanhwork@gmail.com
 - **LinkedIn:** linkedin.com/in/dawork
 - **GitHub:** github.com/nducanh1010
-- **Portfolio:** `nducanh1010.github.io` — **source exists but is not deployed (404)**. Deploy GitHub
-  Pages, then add it to the CV.
+- **Portfolio:** `nducanh1010.github.io` — **đã thêm vào CV** (dòng liên hệ, sau GitHub). Trước đó
+  URL trả 404 vì GitHub Pages chưa bật — **cần xác nhận URL đang trả 200**, nếu không thì bỏ lại.
 - **Employer:** Vivas (VNPT Media) — Hanoi
 - **Role:** Frontend Developer
 - **Tenure:** 10/2024 – present (2 years 1 month)
@@ -225,5 +225,5 @@ Vivas software team.
 | 3 | **Scale numbers** — see the strategy in `interview_notes.md` | JD states "> 1 million users" |
 | 4 | **Agile / Scrum** — usable? | JD keyword |
 | 5 | **Figma** — usable? | JD keyword ("Chuyển đổi thiết kế (Figma)") |
-| 6 | **Deploy the portfolio** | Currently a dead link |
-| 7 | **GitHub / LinkedIn** | Both present; portfolio is the missing third |
+| 6 | **Deploy the portfolio** | Link đã đưa vào CV — cần xác nhận URL còn sống (không còn là dead link) |
+| 7 | **GitHub / LinkedIn / Portfolio** | Cả 3 đã có trong header. Portfolio = `nducanh1010.github.io` |

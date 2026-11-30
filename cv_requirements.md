@@ -240,7 +240,7 @@ Và câu trả lời khi bị hỏi "bao nhiêu cảnh báo?":
 |---|---|---|
 | 1 | **Số liệu** | 3 số chắc chắn có thể khai: 8 module report (100%), 2 deployment (RAN + Core), 5 nhóm thiết bị (alarm/cell/RRU/site/hardware). Cần thêm: quy mô người dùng / cảnh báo, số màn hình |
 | 2 | **Hiểu nghiệp vụ** | Xem `domain_notes.md` — đây là thứ thay cho việc viết test. Không khai Jasmine (chưa có test thật); bù lại bằng chiều sâu nghiệp vụ |
-| 3 | **Portfolio** | `nducanh1010.github.io` → 404, chưa deploy. Source là Nuxt + Tailwind + i18n, bật GitHub Pages là xong |
+| 3 | **Portfolio** | `nducanh1010.github.io` — **đã thêm vào dòng liên hệ** của CV. Trước đó trả 404 (GitHub Pages chưa bật) — cần xác nhận URL còn sống |
 | 4 | **Dòng ngày của "Frontend Developer"** | Đang nằm lệch dòng (vì đã bỏ dòng stack cấp job cho khớp concept file mẫu). Chọn: để trống, hay đưa `TypeScript` vào? |
 
 ---

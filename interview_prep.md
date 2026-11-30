@@ -221,14 +221,30 @@
 > Kể theo cấu trúc: **Triệu chứng → Bạn tìm ra gì → Bạn sửa gì → Kết quả là gì.**
 
 **Q: How do you handle code review?**
-> ⚠️ **Cần chuẩn bị.** Đừng nói "tôi review code của người khác" nếu không có bằng chứng.
+> "Reviews are spec-driven and automated. Every change starts from a written
+> spec — what the feature should do and, just as important, what it shouldn't
+> — and a webhook runs a review against that spec on every pull request. So the
+> question being asked is not 'does this look right' but 'does this do what the
+> spec says'. The repo-level agent rules are what make that useful: they tell
+> the reviewer the project's structure, naming and tooling conventions, so the
+> feedback comes back in the project's own terms instead of generic advice.
+> When a pull request is contentious, the spec is the tie-breaker — we argue
+> about the requirement, not about personal preference."
+
+> ⚠️ **Không nói "tôi review code của người khác"** — quy trình là tự động theo spec, không
+> phải bạn ngồi đọc PR của đồng nghiệp. Nói đúng: *review chạy tự động, và bạn là người xây
+> / duy trì phần agent rules và luồng webhook đó.* Nếu interviewer hỏi "bạn có bao giờ
+> reject PR không?" → trả lời thật: phần đó do team quyết định, bạn phụ trách phần spec và
+> cấu hình để review chạy đúng.
 
 **Q: Tell me about the AI-assisted workflow.**
-> "We keep agent instructions at the repository level, so Claude Code reads the
+> "We keep agent instructions at the repository level, so the assistant reads the
 > conventions of the repo before it changes anything — the structure, the
 > naming, the tooling. For me it took over the repetitive parts: finding where
 > a behaviour lives across a large codebase, generating test scaffolding, and
-> drafting technical documentation from the source."
+> drafting technical documentation from the source. The same rules also drive
+> the pull-request review, so the review knows what the project is supposed to
+> look like."
 
 > ⚠️ **Nói thẳng phần test scaffolding:** *"The scaffolding was generated. That's fine for
 > boilerplate, but the actual test cases still need someone who knows the behaviour."*
