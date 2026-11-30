@@ -42,3 +42,6 @@ Thumbs.db
 .DS_Store
 .vscode/
 .idea/
+
+# Local agent skills installed by `npx skills add` - tooling, not part of this project
+.agents/
