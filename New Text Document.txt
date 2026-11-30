@@ -1,0 +1,44 @@
+
+Nhân viên phát triển phần mềm (Web)
+Dự án	Tammi – Viettel Telecom
+Địa điểm	Viettel Telecom, Số 1 Giang Văn Minh, Hà Nội
+Cấp bậc	Nhân viên phát triển phần mềm
+Thu nhập	Thỏa thuận theo năng lực khi trao đổi tuyển dụng
+Nhận việc	Ưu tiên ứng viên có thể onboard sớm
+Hồ sơ	ntthuy@techasians.com
+Giới thiệu cơ hội
+Tham gia dự án Tammi, làm việc tại Viettel Telecom, phát triển sản phẩm công nghệ phục vụ lượng người dùng lớn. Vị trí phù hợp với ứng viên mong muốn tham gia môi trường phát triển sản phẩm chú trọng hiệu năng, bảo mật và trải nghiệm người dùng.
+Mô tả công việc
+●	Phát triển, tối ưu và bảo trì các ứng dụng web bằng ReactJS/Angular và TypeScript, đảm bảo hiệu suất, giao diện và trải nghiệm người dùng:
+●	Web portal.
+●	Hệ thống quản trị/CMS.
+●	Web mini-app.
+●	Chuyển đổi thiết kế (Figma) thành giao diện responsive, tương thích đa trình duyệt.
+●	Xây dựng component tái sử dụng, tích hợp API với Backend, quản lý state.
+●	Quản lý mã nguồn với Git, tham gia review code, CI/CD, Agile/Scrum.
+●	Phối hợp cùng Design, Backend, QA, PM để đảm bảo tiến độ & chất lượng sản phẩm.
+Yêu cầu ứng viên
+Yêu cầu bắt buộc
+●	Thành thạo JavaScript (ES6+), TypeScript, HTML5, CSS3/SCSS.
+●	Thành thạo ít nhất một trong hai framework ReactJS hoặc Angular; làm được cả hai là lợi thế.
+●	Kinh nghiệm quản lý state:
+●	ReactJS: Redux/Zustand.
+●	Angular: RxJS/NgRx.
+●	Kinh nghiệm tích hợp RESTful API.
+●	Kinh nghiệm làm giao diện responsive, cross-browser; sử dụng Git, CI/CD.
+●	Kỹ năng teamwork, giao tiếp, giải quyết vấn đề.
+Ưu tiên
+●	Kinh nghiệm với Next.js, micro-frontend, Unit Test (Jest/Jasmine).
+●	Có kinh nghiệm phát triển web mini-app/H5 chạy trong SuperApp (WebView) hoặc sản phẩm OTT có số lượng người dùng lớn (> 1 triệu users) là một lợi thế lớn.
+●	Biết thêm VueJS hoặc Node.js.
+Trình độ học vấn
+●	Tốt nghiệp ĐH chuyên ngành CNTT, Khoa học máy tính, Kỹ thuật phần mềm hoặc liên quan.
+●	Nếu có chứng chỉ lập trình hoặc kinh nghiệm thực tế phát triển sản phẩm sẽ là lợi thế.
+Công nghệ liên quan
+- JavaScript, TypeScript, HTML5, CSS3 - ReactJS, Angular - Redux, RxJS, NgRx - Git, CI/CD
+Chế độ và quyền lợi
+●	Hợp đồng và chế độ đãi ngộ áp dụng theo chính sách chung của Tập đoàn; nội dung cụ thể được trao đổi trong quá trình tuyển dụng.
+●	Mức thu nhập trao đổi, thỏa thuận dựa trên năng lực và mức độ phù hợp của ứng viên.
+●	Cơ hội tham gia phát triển sản phẩm công nghệ tại Viettel Telecom trong dự án Tammi.
+Ứng tuyển
+Gửi CV về: ntthuy@techasians.com. Tiêu đề gợi ý: [Tammi] – Web Frontend Developer – Họ tên. Ưu tiên hồ sơ có thể sắp xếp nhận việc sớm.

@@ -1,38 +1,24 @@
 # ---------------------------------------------------------------------------
-# Internal VNPT / Vivas material - DO NOT PUBLISH
-#   These contain API specs, internal wiki exports and screenshots from a
-#   telecom OSS platform. They are confidential to the employer.
+# Internal VNPT / Vivas material & Archive - DO NOT PUBLISH
 # ---------------------------------------------------------------------------
 API Client MyTV SuperApp.docx.txt
-MiniApp - Thanh toán t*
-miniApp - Tiện ích myTV _ GDS wiki*
-*_GDS wiki_files/
+MiniApp - Thanh to*
+miniApp - Ti*
+*GDS wiki*
+*GDS wiki_files/
+*.zip
 CV.zip
-New Text Document.txt
 
 # ---------------------------------------------------------------------------
-# Third-party / working files
+# Temp / Build / Test
 # ---------------------------------------------------------------------------
-CV_Extracted.docx
-create_cv.py
 _testout/
 __c.docx
 *.tmp
 
-# Skill installed locally by `npx skills add` (belongs to the upstream repo,
-# not part of this CV project)
+# Skill installed locally
 .agents/
 skills-lock.json
-
-# ---------------------------------------------------------------------------
-# Local working notes
-#   These contain internal module names, API details and colleague names.
-#   Kept local on purpose. Remove the line below if you want one of them public.
-# ---------------------------------------------------------------------------
-cv_requirements.md
-interview_prep.md
-domain_notes.md
-target_role_brief.md
 
 # OS / editor
 Thumbs.db
