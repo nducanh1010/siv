@@ -16,10 +16,6 @@ _testout/
 __c.docx
 *.tmp
 
-# Skill installed locally
-.agents/
-skills-lock.json
-
 # OS / editor
 Thumbs.db
 .DS_Store

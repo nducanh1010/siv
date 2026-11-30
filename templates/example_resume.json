@@ -1,0 +1,54 @@
+{
+  "name": "NGUYEN VAN A",
+  "headline": "Senior Data Analyst",
+  "contact": {
+    "location": "Ha Noi, Vietnam",
+    "email": "a@example.com",
+    "phone": "+84 90 000 0000",
+    "linkedin": "linkedin.com/in/nguyenvana"
+  },
+  "summary": "Data analyst with 5 years of experience turning messy operational data into decisions for retail and fintech teams. Strongest in SQL, dbt and customer segmentation. Cut a client's monthly reporting cycle from 9 hours to 40 minutes.",
+  "skills": [
+    {"category": "Technical", "items": ["SQL", "Python", "dbt", "BigQuery", "Power BI"]},
+    {"category": "Domain", "items": ["Customer Analytics", "Fraud Detection", "Retail"]},
+    {"category": "Soft", "items": ["Stakeholder Communication", "Data Storytelling"]}
+  ],
+  "experience": [
+    {
+      "title": "Senior Data Analyst",
+      "company": "Finsmart",
+      "location": "Ha Noi",
+      "start": "Mar 2022",
+      "end": "Present",
+      "bullets": [
+        "Rebuilt the company-wide reporting layer in dbt on BigQuery, cutting monthly reporting time from 9 hours to 40 minutes for a 12-person operations team.",
+        "Launched a churn model on 1.8M customer records that identified 4,200 at-risk accounts, worth $610K in retained annual revenue in the first two quarters.",
+        "Led 3 analyst trainings on SQL and experiment design, reducing ticket volume for data requests by 35%.",
+        "Partnered with the fraud team to build a rules + anomaly-score pipeline screening 25,000 transactions per day, lowering manual review cases by 28%."
+      ]
+    },
+    {
+      "title": "Data Analyst",
+      "company": "RetailOne",
+      "location": "HCMC",
+      "start": "Jul 2020",
+      "end": "Feb 2022",
+      "bullets": [
+        "Designed the segmentation dashboard used in 40+ weekly campaign planning meetings across 8 regional managers.",
+        "Reduced stock-out incidents by 18% by forecasting demand for 120 SKUs from 3 years of sales history."
+      ]
+    }
+  ],
+  "projects": [
+    {"name": "Hanoi Bike Share Analysis", "stack": "Python, pandas, Plotly", "link": "github.com/example/bike-share", "description": "Analyzed 2M trips to recommend 12 new station locations, accepted by the city transport authority."}
+  ],
+  "education": [
+    {"degree": "BSc Statistics & Data Science", "institution": "University of Economics", "location": "Ha Noi", "start": "2016", "end": "2020", "details": ["GPA 3.6/4.0"]}
+  ],
+  "certifications": [
+    {"name": "Google Data Analytics Professional Certificate", "issuer": "Google", "date": "2021"},
+    {"name": "AWS Certified Data Analytics", "issuer": "Amazon Web Services", "date": "2023"}
+  ],
+  "languages": [{"name": "Vietnamese", "level": "Native"}, {"name": "English", "level": "Business"}],
+  "interests": ["Running", "Data storytelling", "Open source"]
+}
